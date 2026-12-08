@@ -40,9 +40,6 @@ Random Forest is selected by training cross-validation (macro F1 0.6203). It has
 
 ## Limitations
 Missing readings are imputed; classes are imbalanced; geographic/temporal representativeness and microbiological safety are not established. No external validation or probability calibration has been performed.
-
-## Data and submission
-Dataset and assignment supplied by VOIS; redistribution terms were not provided. Confirm permission before public redistribution or use an evaluator-accessible repository consistent with programme rules. Review and personalize the notebook, understand each step and comply with the programme's originality and AI-use rules. Do not publish your AICTE ID, registered email or certificate in the repository; add those only to official submission materials as required.
 =======
 # vois-water-quality-prediction
 Machine Learning based Water Quality Prediction and Analysis | VOIS AICTE Major Internship Project 2026–2027.
